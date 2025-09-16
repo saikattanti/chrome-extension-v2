@@ -1,0 +1,18 @@
+This is a placeholder for the icon.png file.
+
+To complete the setup, you'll need to:
+1. Create or download a 128x128 pixel PNG icon for your extension
+2. Save it as "icon.png" in the public/ directory
+3. The icon should represent YouTube summarization (perhaps a play button with text lines or an AI symbol)
+
+You can create icons using tools like:
+- Canva
+- GIMP
+- Photoshop
+- Online icon generators
+- AI image generators
+
+The icon will be displayed in:
+- Chrome toolbar
+- Extensions page
+- When users browse for extensions
